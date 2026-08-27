@@ -22,16 +22,6 @@
 
 ---
 
-## 📊 Results
-
-- Guest network is **isolated** from internal infrastructure.
-- Open **Telnet** discovered on a neighboring host.
-- Open **DNS resolver** identified.
-- Physical credentials obtained (not used).
-- No access to the HIS was gained.
-
----
-
 ## 🧠 Conclusion
 
 The network has basic isolation but exposes vulnerable services. Access to the target system is not possible without authentication and physical presence.
